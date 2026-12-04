@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+qalaquest.tar
+index-check.html
+route-check.html
+weather-check.json
